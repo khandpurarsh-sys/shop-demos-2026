@@ -1,53 +1,107 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tohrivaz Boutique | Designer Boutique in Amazon Market, SCF 7, Mohali</title><meta name="description" content="Designer suits and custom stitching, with 4.8 stars from over 200 happy customers in Mohali."><meta name="theme-color" content="#12060b">
-<style>:root{--bg:#12060b;--a:#e9c46a}*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-#gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
-main{position:relative;z-index:1}
-section{min-height:100vh;display:flex;align-items:center;padding:96px 7vw}
-.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
-nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 7vw;backdrop-filter:blur(14px);background:linear-gradient(var(--bg),transparent)}
-nav b{letter-spacing:.14em;text-transform:uppercase;font-size:13px}
-.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--a);color:#111;font-weight:600;text-decoration:none;font-size:15px;transition:transform .25s,box-shadow .25s}
-.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 10px 30px color-mix(in srgb,var(--a) 50%,transparent)}
-.btn.ghost{background:transparent;color:#fff;border:1px solid #fff5;margin-left:10px}
-#hero .hero-copy{max-width:640px}
-.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--a);margin-bottom:20px}
-h1{font-size:clamp(46px,9vw,112px);line-height:.98;margin-bottom:24px}
-.lead{font-size:clamp(16px,2vw,20px);line-height:1.55;color:#fffb;margin-bottom:34px;max-width:520px}
-.scroll{position:absolute;bottom:28px;left:7vw;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#fff8}
-.panel{max-width:560px}
-h2{font-size:clamp(32px,5vw,60px);line-height:1.05;margin-bottom:22px}
-.stats{display:flex;gap:40px;margin-top:30px;flex-wrap:wrap}
-.stat b{display:block;font-size:clamp(40px,6vw,72px);color:var(--a);font-family:Georgia,serif;font-weight:400}
-.stat span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#fff9}
-#services{flex-direction:column;align-items:flex-start;justify-content:center;gap:28px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;width:100%}
-.card{padding:30px;border-radius:24px;background:#ffffff0f;border:1px solid #ffffff1f;backdrop-filter:blur(18px);transition:transform .3s,background .3s}
-.card:hover{transform:translateY(-6px);background:#ffffff1a}
-.card h3{font-size:22px;margin-bottom:10px;font-family:Georgia,serif;font-weight:400}
-.card p{color:#fffa;line-height:1.5;font-size:15px}
-#visit{flex-direction:column;align-items:center;justify-content:center;text-align:center}
-#visit .panel{max-width:640px}
-.phone{font-size:clamp(30px,6vw,56px);font-family:Georgia,serif;color:var(--a);text-decoration:none;display:block;margin:18px 0 28px}
-footer{position:relative;z-index:1;padding:28px 7vw;font-size:12px;color:#fff7;text-align:center;border-top:1px solid #fff2}
-.ready .hero-copy{visibility:visible}
-@media(max-width:760px){section{padding:90px 24px;align-items:flex-end}#hero{align-items:flex-end;padding-bottom:110px}#about{align-items:flex-end}.btn.ghost{margin:10px 0 0}nav{padding:14px 24px}.scroll{display:none}.card{padding:22px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
-<canvas id="gl"></canvas>
-<nav><b>Tohrivaz Boutique</b><a class="btn" href="tel:+917657855958">Call</a></nav>
+<title>Tohrivaz Boutique | Designer Boutique in Amazon Market, SCF 7, Mohali</title><meta name="description" content="Designer suits and custom stitching, with 4.8 stars from over 200 happy customers in Mohali."><meta name="theme-color" content="#fbf3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#fbf3ee;--ink:#34121f;--a:#e08a9f;--b:#f0c97a;--c:#c9a0dc;--deep:#8c1c3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--r:28px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
+.serif{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.02em}
+/* liquid background */
+.liquid{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:42% 58% 63% 37%/45% 40% 60% 55%;filter:blur(60px);opacity:.75;will-change:transform,border-radius;animation:morph 14s ease-in-out infinite,drift 22s ease-in-out infinite}
+.b1{width:56vmax;height:56vmax;background:var(--a);top:-18vmax;right:-14vmax}
+.b2{width:48vmax;height:48vmax;background:var(--b);bottom:-16vmax;left:-14vmax;animation-delay:-5s,-8s}
+.b3{width:36vmax;height:36vmax;background:var(--c);top:30vh;left:30vw;opacity:.55;animation-delay:-9s,-3s}
+@keyframes morph{0%,100%{border-radius:42% 58% 63% 37%/45% 40% 60% 55%}33%{border-radius:60% 40% 35% 65%/55% 62% 38% 45%}66%{border-radius:35% 65% 55% 45%/60% 35% 65% 40%}}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(6vw,4vh,0) rotate(40deg)}}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,nav,footer{position:relative;z-index:2}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:22px;padding:10px 12px 10px 24px;border-radius:99px;background:#ffffffaa;backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid #ffffffcc;box-shadow:0 8px 30px #0000000d;max-width:calc(100vw - 24px)}
+nav b{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:17px;white-space:nowrap}
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;text-decoration:none;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:-40%;z-index:-1;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),var(--a),transparent 55%);opacity:0;transition:opacity .4s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0002}.btn:hover::before{opacity:.9}
+.btn.sm{padding:10px 20px;font-size:14px}
+.btn.glass{background:#ffffffaa;color:var(--ink);border:1px solid #fff;backdrop-filter:blur(10px)}
+section{position:relative;padding:clamp(80px,14vh,150px) 6vw}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;padding:8px 16px;border-radius:99px;background:#ffffffaa;border:1px solid #fff;font-size:12px;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(10px);margin-bottom:26px;align-self:flex-start}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--deep);box-shadow:0 0 0 0 var(--deep);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #0000}100%{box-shadow:0 0 0 0 #0000}}
+h1{font-size:clamp(46px,9.5vw,138px);line-height:.98;margin-bottom:28px}
+h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .l span{display:inline-block;transform:translateY(110%);animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+h1 .l:nth-child(2) span{animation-delay:.12s}
+h1 em{font-style:italic;background:linear-gradient(100deg,var(--deep),var(--a),var(--b),var(--deep));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+@keyframes up{to{transform:none}}@keyframes flow{to{background-position:300% 0}}
+.lead{font-size:clamp(17px,2vw,22px);max-width:560px;color:color-mix(in srgb,var(--ink) 75%,transparent);margin-bottom:36px;opacity:0;animation:fade 1s .5s forwards}
+.cta{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s .7s forwards}
+@keyframes fade{to{opacity:1}}
+.rate-card{position:absolute;right:6vw;bottom:12vh;padding:22px 26px;border-radius:var(--r);background:#ffffffb8;backdrop-filter:blur(20px);border:1px solid #fff;box-shadow:0 20px 50px #00000014;animation:float 7s ease-in-out infinite}
+.rate-card b{font-family:Fraunces,Georgia,serif;font-size:54px;font-weight:400;line-height:1;display:block}
+.rate-card span{font-size:13px;color:color-mix(in srgb,var(--ink) 65%,transparent)}
+.stars{color:var(--deep);letter-spacing:3px;font-size:15px;margin-bottom:6px}
+@keyframes float{50%{transform:translateY(-14px)}}
+/* marquee */
+.marq{overflow:hidden;white-space:nowrap;padding:26px 0;border-block:1px solid color-mix(in srgb,var(--ink) 12%,transparent);background:#ffffff66;backdrop-filter:blur(8px)}
+.marq div{display:inline-block;animation:slide 28s linear infinite;font-family:Fraunces,Georgia,serif;font-size:clamp(26px,4vw,48px);font-style:italic}
+.marq span{margin:0 28px}.marq span::after{content:"\2726";margin-left:56px;color:var(--deep);font-style:normal;font-size:.6em;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* about */
+#about{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+h2{font-size:clamp(34px,5.4vw,74px);line-height:1.02;margin-bottom:22px}
+.muted{color:color-mix(in srgb,var(--ink) 70%,transparent);font-size:18px;max-width:520px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.glass-card{padding:30px;border-radius:var(--r);background:#ffffffa6;backdrop-filter:blur(18px);border:1px solid #fff;box-shadow:0 14px 40px #0000000d;position:relative;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.glass-card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 45%,transparent),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
+.glass-card:hover{transform:translateY(-6px);box-shadow:0 26px 60px #00000018}.glass-card:hover::before{opacity:1}
+.stat b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(48px,6vw,84px);line-height:1;color:var(--deep)}
+.stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--ink) 60%,transparent)}
+/* services */
+#services .head{margin-bottom:46px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card .n{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:var(--deep);margin-bottom:60px;display:block}
+.card h3{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:28px;margin-bottom:10px;letter-spacing:-.01em}
+.card p{color:color-mix(in srgb,var(--ink) 70%,transparent)}
+/* visit */
+#visit{text-align:center;display:flex;flex-direction:column;align-items:center}
+.panel{max-width:760px;width:100%;padding:clamp(40px,7vw,90px) clamp(24px,5vw,60px);border-radius:48px;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 55%,#fff),color-mix(in srgb,var(--b) 55%,#fff),color-mix(in srgb,var(--c) 55%,#fff));background-size:200% 200%;animation:grad 10s ease infinite;box-shadow:0 30px 80px #0000001a;border:1px solid #fff}
+@keyframes grad{50%{background-position:100% 100%}}
+.phone{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(34px,7vw,72px);color:var(--ink);text-decoration:none;margin:12px 0 30px;letter-spacing:-.02em}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:30px 6vw;text-align:center;font-size:12px;color:color-mix(in srgb,var(--ink) 55%,transparent)}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px) scale(.98);filter:blur(10px);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),filter 1.1s;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none;filter:none}
+@media(max-width:820px){#about{grid-template-columns:1fr}.rate-card{position:relative;right:auto;bottom:auto;margin-top:40px;align-self:flex-start}nav{gap:12px;padding-left:18px}nav .btn{padding:9px 16px}#hero{padding-top:110px}.btn{padding:13px 22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,h1 .l span,.lead,.cta{opacity:1!important;transform:none!important;filter:none!important}}
+</style></head><body>
+<div class="liquid"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><div class="grain"></div>
+<nav><b>Tohrivaz Boutique</b><a class="btn sm" href="tel:+917657855958">Call</a></nav>
 <main>
-<section id="hero"><div class="hero-copy"><div class="eyebrow">Designer Boutique &middot; Amazon Market, SCF 7, Mohali</div><h1 class="serif">Wear something made for you.</h1><p class="lead">Designer suits and custom stitching, with 4.8 stars from over 200 happy customers in Mohali.</p>
-<a class="btn" href="tel:+917657855958">Book a visit</a><a class="btn ghost" href="https://wa.me/917657855958">WhatsApp us</a></div><div class="scroll">Scroll</div></section>
-<section id="about"><div class="panel reveal"><div class="eyebrow">Loved locally</div><h2 class="serif">Rated 4.8 by 212+ customers.</h2>
-<p class="lead">Ratings from Google reviews. Come see why people keep coming back.</p>
-<div class="stats"><div class="stat"><b data-count="4.8" data-dec="1">0</b><span>Google rating</span></div><div class="stat"><b data-count="212">0</b><span>Reviews</span></div></div></div></section>
-<section id="services"><div class="reveal"><div class="eyebrow">What we do</div><h2 class="serif">Made with care.</h2></div>
-<div class="cards"><div class="card reveal"><h3>Custom stitching</h3><p>Your measurements, your design.</p></div><div class="card reveal"><h3>Designer wear</h3><p>Suits, lehengas and festive outfits.</p></div><div class="card reveal"><h3>Alterations</h3><p>Make a favourite outfit fit perfectly.</p></div></div></section>
-<section id="visit"><div class="panel reveal"><div class="eyebrow">Visit or call</div><h2 class="serif">Amazon Market, SCF 7, Mohali</h2>
-<a class="phone" href="tel:+917657855958">+91 76578 55958</a><a class="btn" href="tel:+917657855958">Call now</a><a class="btn ghost" href="https://wa.me/917657855958">WhatsApp</a></div></section>
+<section id="hero"><div class="eyebrow"><i></i>Designer Boutique &middot; Amazon Market, SCF 7, Mohali</div>
+<h1 class="serif"><span class="l"><span>Wear something</span></span><span class="l"><span><em>made for you.</em></span></span></h1>
+<p class="lead">Designer suits and custom stitching, with 4.8 stars from over 200 happy customers in Mohali.</p>
+<div class="cta"><a class="btn" href="tel:+917657855958">Book a visit</a><a class="btn glass" href="https://wa.me/917657855958">WhatsApp us</a></div>
+<div class="rate-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.8</b><span>212 Google reviews</span></div></section>
+<div class="marq"><div><span>Custom stitching</span><span>Designer suits</span><span>Lehengas</span><span>Festive wear</span><span>Alterations</span><span>Custom stitching</span><span>Designer suits</span><span>Lehengas</span><span>Festive wear</span><span>Alterations</span><span>Custom stitching</span><span>Designer suits</span><span>Lehengas</span><span>Festive wear</span><span>Alterations</span><span>Custom stitching</span><span>Designer suits</span><span>Lehengas</span><span>Festive wear</span><span>Alterations</span></div></div>
+<section id="about"><div class="rv"><h2 class="serif">Loved by 212+ <em>customers</em> nearby.</h2><p class="muted">Ratings from Google reviews. Come and see why people keep coming back.</p></div>
+<div class="stats"><div class="glass-card stat rv" style="--d:.1s"><b data-count="4.8" data-dec="1">0</b><span>Google rating</span></div><div class="glass-card stat rv" style="--d:.2s"><b data-count="212">0</b><span>Reviews</span></div></div></section>
+<section id="services"><div class="head rv"><h2 class="serif">What we <em>do</em>.</h2></div>
+<div class="cards"><div class="glass-card card rv" style="--d:0s"><span class="n">01</span><h3>Custom stitching</h3><p>Your measurements, your design.</p></div><div class="glass-card card rv" style="--d:0.12s"><span class="n">02</span><h3>Designer wear</h3><p>Suits, lehengas and festive outfits.</p></div><div class="glass-card card rv" style="--d:0.24s"><span class="n">03</span><h3>Alterations</h3><p>Make a favourite outfit fit perfectly.</p></div></div></section>
+<section id="visit"><div class="panel rv"><h2 class="serif">Come say <em>hello</em>.</h2><p class="muted" style="margin:0 auto">Amazon Market, SCF 7, Mohali</p>
+<a class="phone" href="tel:+917657855958">+91 76578 55958</a><div class="row"><a class="btn" href="tel:+917657855958">Call now</a><a class="btn glass" href="https://wa.me/917657855958">WhatsApp</a></div></div></section>
 </main>
 <footer>Design preview for Tohrivaz Boutique. Not the official website. Details to be confirmed with the owner.</footer>
-<script>window.SHOP={"scene":"fabric","bg":"#12060b","c1":"#8c1c3a","c2":"#e9c46a"}</script><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js"}}</script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script><script type="module">import*as e from"three";var M=window.gsap,P=window.ScrollTrigger;M.registerPlugin(P);var l=window.SHOP,p=matchMedia("(max-width: 760px)").matches,k=matchMedia("(prefers-reduced-motion: reduce)").matches,L=document.getElementById("gl"),w=new e.WebGLRenderer({canvas:L,antialias:!p,alpha:!0,powerPreference:"high-performance"});w.setPixelRatio(Math.min(devicePixelRatio,p?1.5:2));w.toneMapping=e.ACESFilmicToneMapping;w.toneMappingExposure=1.1;var T=new e.Scene,g=new e.PerspectiveCamera(40,1,.1,100);g.position.set(0,.3,7.5);var d=t=>new e.Color(t);T.add(new e.HemisphereLight(d(l.c1),d(l.bg),.9));var S=new e.DirectionalLight(16777215,2.6);S.position.set(4,5,5);T.add(S);var z=new e.PointLight(d(l.c2),60,30);z.position.set(-5,2,-2);T.add(z);var A=new e.PointLight(d(l.c1),40,30);A.position.set(4,-3,3);T.add(A);(function(){let r=new e.PMREMGenerator(w),a=new e.Scene,o=new e.SphereGeometry(10,24,16),c=new e.MeshBasicMaterial({side:e.BackSide,vertexColors:!0}),n=[],E=o.attributes.position;for(let s=0;s<E.count;s++){let h=(E.getY(s)/10+1)/2,f=d(l.bg).lerp(d(l.c1),h*.8);n.push(f.r,f.g,f.b)}o.setAttribute("color",new e.Float32BufferAttribute(n,3)),a.add(new e.Mesh(o,c));for(let s=0;s<4;s++){let h=new e.Mesh(new e.PlaneGeometry(6,2),new e.MeshBasicMaterial({color:s%2?d(l.c2):16777215,side:e.DoubleSide}));h.position.set(Math.cos(s*1.6)*7,3+s,Math.sin(s*1.6)*7),h.lookAt(0,0,0),a.add(h)}T.environment=r.fromScene(a,.04).texture})();var i=new e.Group;T.add(i);i.position.set(p?0:2.3,p?2.1:0,0);p&&i.scale.setScalar({fabric:.42,gem:.55,phone:.6,cake:.62,donut:.62}[l.scene]);var m=t=>new e.MeshPhysicalMaterial(Object.assign({roughness:.35,metalness:.1,clearcoat:.6,clearcoatRoughness:.2},t)),u=[],F={donut(){let t=new e.Mesh(new e.TorusGeometry(1.3,.62,48,96),m({color:14259519,roughness:.7,clearcoat:.1})),r=new e.Mesh(new e.TorusGeometry(1.3,.66,48,96,Math.PI*2),m({color:16748465,roughness:.25,clearcoat:1}));r.scale.set(1,1,.62),r.position.z=.22,i.add(t,r);let a=new e.InstancedMesh(new e.CapsuleGeometry(.035,.16,4,8),m({color:16777215}),p?70:140),o=new e.Object3D,c=[16777215,16769126,8118258,11728879,16242400];for(let n=0;n<a.count;n++){let E=Math.random()*Math.PI*2,s=1.3+(Math.random()-.5)*.9;o.position.set(Math.cos(E)*s,Math.sin(E)*s,.62*.95+Math.random()*.12),o.position.z=.22+Math.sqrt(Math.max(0,.66*.66-(s-1.3)**2))*.62+.03,o.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3),o.updateMatrix(),a.setMatrixAt(n,o.matrix),a.setColorAt(n,d(c[n%5]))}i.add(a),y(16777215,16765286,"crumb"),i.rotation.x=.9,u.push(n=>{i.rotation.z=n*.35,i.rotation.x=.9+Math.sin(n*.7)*.12})},cake(){let t=[[1.5,.8,16175553],[1.1,.7,16757702],[.7,.6,8077102]],r=-1.2;t.forEach(([o,c,n])=>{let E=new e.Mesh(new e.CylinderGeometry(o,o,c,64),m({color:n,roughness:.5}));E.position.y=r+c/2,i.add(E);let s=new e.Mesh(new e.TorusGeometry(o,.07,16,64),m({color:16777215,roughness:.2}));s.rotation.x=Math.PI/2,s.position.y=r+c,i.add(s),r+=c});let a=new e.Mesh(new e.SphereGeometry(.28,32,32),m({color:12653087,roughness:.1,clearcoat:1}));a.position.y=r+.28,i.add(a);for(let o=0;o<5;o++){let c=o/5*Math.PI*2,n=new e.Mesh(new e.CylinderGeometry(.03,.03,.4),m({color:16769126}));n.position.set(Math.cos(c)*.4,r+.2,Math.sin(c)*.4),i.add(n);let E=new e.Mesh(new e.SphereGeometry(.06,12,12),new e.MeshBasicMaterial({color:16753920}));E.position.set(n.position.x,r+.45,n.position.z),E.userData.p=o,i.add(E),u.push(s=>{E.scale.setScalar(1+Math.sin(s*9+E.userData.p)*.25)})}y(16777215,16748459,"sprinkle"),i.position.y=.1,i.rotation.x=.25,u.push(o=>{i.rotation.y=o*.45})},fabric(){let a=new e.PlaneGeometry(5.2,4,64,64),o=m({color:d(l.c1),roughness:.4,metalness:.2,side:e.DoubleSide,clearcoat:.8,sheen:1,sheenColor:d(l.c2)}),c=new e.Mesh(a,o);i.add(c);let n=a.attributes.position,E=n.array.slice();u.push(s=>{for(let h=0;h<n.count;h++){let f=E[h*3],H=E[h*3+1];n.setZ(h,Math.sin(f*1.3+s*1.2)*.45+Math.sin(H*2+s*.9)*.2+Math.sin((f+H)*3+s*2)*.06)}n.needsUpdate=!0,a.computeVertexNormals(),i.rotation.y=Math.sin(s*.3)*.35,i.rotation.x=-.15}),y(16777215,d(l.c2).getHex(),"sparkle")},gem(){let t=new e.Mesh(new e.IcosahedronGeometry(1.5,1),m({color:d(l.c1),metalness:.9,roughness:.12,flatShading:!0,clearcoat:1,envMapIntensity:1.6})),r=new e.Mesh(new e.IcosahedronGeometry(1.85,1),new e.MeshBasicMaterial({color:d(l.c2),wireframe:!0,transparent:!0,opacity:.35}));i.add(t,r),[2.4,2.9].forEach((a,o)=>{let c=new e.Mesh(new e.TorusGeometry(a,.025,12,128),new e.MeshBasicMaterial({color:d(o?l.c1:l.c2)}));c.rotation.set(1+o,o,0),i.add(c),u.push(n=>{c.rotation.z=n*(.3+o*.2)})}),y(16777215,d(l.c2).getHex(),"sparkle"),u.push(a=>{t.rotation.y=a*.5,t.rotation.x=a*.2,r.rotation.y=-a*.25,r.rotation.z=a*.15})},phone(){let t=new e.Mesh(new e.BoxGeometry(1.5,3,.16,1,1,1),m({color:1777447,metalness:.95,roughness:.2})),r=new e.Mesh(new e.PlaneGeometry(1.36,2.84),new e.MeshBasicMaterial({color:d(l.c1)}));r.position.z=.085;let a=new e.Mesh(new e.PlaneGeometry(1.36,2.84),new e.ShaderMaterial({transparent:!0,uniforms:{t:{value:0},c:{value:d(l.c2)}},vertexShader:"varying vec2 v; void main(){ v=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",fragmentShader:"varying vec2 v; uniform float t; uniform vec3 c; void main(){ float l=smoothstep(.02,0.,abs(fract(v.y*3.-t*.4)-.5)-.48); float g=.25+.35*sin(v.y*14.+t*3.)*sin(v.x*10.-t); gl_FragColor=vec4(mix(vec3(.02,.05,.1),c,g+l),1.); }"}));a.position.z=.09;let o=new e.Mesh(new e.CylinderGeometry(.2,.2,.05,32),m({color:3357254,metalness:1,roughness:.2}));o.rotation.x=Math.PI/2,o.position.set(-.4,1.1,-.1);let c=new e.Group;c.add(t,a,o),i.add(c),u.push(n=>{a.material.uniforms.t.value=n,c.rotation.y=Math.sin(n*.6)*.7,c.rotation.x=Math.sin(n*.4)*.15,c.position.y=Math.sin(n)*.1}),[[2.1,.3,1],[-2,-.9,-1.4]].forEach(([n,E,s],h)=>{let f=new e.Group,H=10;f.add(new e.Mesh(new e.TorusGeometry(.55,.12,12,40),m({color:d(l.c2),metalness:1,roughness:.25})));for(let R=0;R<H;R++){let x=R/H*Math.PI*2,b=new e.Mesh(new e.BoxGeometry(.14,.2,.2),m({color:d(l.c2),metalness:1,roughness:.25}));b.position.set(Math.cos(x)*.7,Math.sin(x)*.7,0),b.rotation.z=x,f.add(b)}f.position.set(n,E,0),f.scale.setScalar(h?1.1:.9),i.add(f),u.push(R=>{f.rotation.z=R*s*.7})}),y(16777215,d(l.c1).getHex(),"spark")}};function y(t,r,a){let o=p?90:220,c=new e.BufferGeometry,n=new Float32Array(o*3);for(let s=0;s<o;s++){let h=3+Math.random()*5,f=Math.random()*Math.PI*2;n[s*3]=Math.cos(f)*h,n[s*3+1]=(Math.random()-.5)*7,n[s*3+2]=Math.sin(f)*h-2}c.setAttribute("position",new e.BufferAttribute(n,3));let E=new e.Points(c,new e.PointsMaterial({color:r,size:.07,transparent:!0,opacity:.85,depthWrite:!1,blending:e.AdditiveBlending}));T.add(E),u.push(s=>{E.rotation.y=s*.04,E.position.y=Math.sin(s*.3)*.15})}F[l.scene]();var v=0,G=0,B=0;addEventListener("pointermove",t=>{v=t.clientX/innerWidth-.5,G=t.clientY/innerHeight-.5});addEventListener("deviceorientation",t=>{t.gamma!=null&&(v=Math.max(-.5,Math.min(.5,t.gamma/60)),G=Math.max(-.5,Math.min(.5,(t.beta-45)/90)))});function I(){let t=innerWidth,r=innerHeight;w.setSize(t,r,!1),g.aspect=t/r,g.position.z=t/r<.8?11:7.5,g.updateProjectionMatrix()}addEventListener("resize",I);I();var D=new e.Clock,C=!0;new IntersectionObserver(t=>{C=t[0].isIntersecting}).observe(document.getElementById("hero"));w.setAnimationLoop(()=>{let t=k?0:D.getElapsedTime();!C&&B>1.6||(u.forEach(r=>r(t)),g.position.x+=(v*1.2-g.position.x)*.05,g.position.y+=(-G*.8+.3-g.position.y)*.05,g.lookAt(0,0,0),i.rotation.y+=0,w.render(T,g))});P.create({trigger:document.body,start:"top top",end:"bottom bottom",scrub:.6,onUpdate:t=>{B=t.progress*4}});M.to(i.position,{x:p?0:2.6,y:p?2.8:0,scrollTrigger:{trigger:"#about",start:"top bottom",end:"top top",scrub:.8}});M.to(i.position,{x:p?0:4.6,y:p?4.5:-1,scrollTrigger:{trigger:"#services",start:"top 80%",end:"top 20%",scrub:.8}});M.to(i.scale,{x:p?.3:.75,y:p?.3:.75,z:p?.3:.75,scrollTrigger:{trigger:"#about",start:"top bottom",end:"top top",scrub:.8}});M.to(".hero-copy",{y:-80,opacity:0,scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom 30%",scrub:!0}});M.from(".hero-copy > *",{y:40,opacity:0,duration:1,stagger:.12,ease:"power3.out",delay:.2});M.utils.toArray(".reveal").forEach(t=>M.from(t,{y:50,opacity:0,duration:.9,ease:"power3.out",scrollTrigger:{trigger:t,start:"top 85%"}}));document.querySelectorAll("[data-count]").forEach(t=>{let r=parseFloat(t.dataset.count),a=t.dataset.dec|0,o={v:0};M.to(o,{v:r,duration:1.6,ease:"power2.out",scrollTrigger:{trigger:t,start:"top 90%"},onUpdate:()=>{t.textContent=o.v.toFixed(a)}})});requestAnimationFrame(()=>document.documentElement.classList.add("ready"));
-</script></body></html>
+<script>
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el,i){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var to=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,done=0;
+ new IntersectionObserver(function(es,o){if(es[0].isIntersecting&&!done){done=1;var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1600),e=1-Math.pow(1-p,3);el.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);o.disconnect()}}).observe(el)});
+document.querySelectorAll('.glass-card,.btn').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+var bl=document.querySelectorAll('.blob'),ticking=0;
+addEventListener('scroll',function(){if(!ticking){ticking=1;requestAnimationFrame(function(){var y=scrollY;bl[0].style.marginTop=(y*-.12)+'px';bl[1].style.marginBottom=(y*-.18)+'px';bl[2].style.marginLeft=(y*.08)+'px';ticking=0})}},{passive:true});
+})();</script></body></html>
