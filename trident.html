@@ -201,6 +201,14 @@ h1,h2{font-family:'Anton',system-ui,sans-serif;font-weight:400}
 .foot .tmark{display:flex;align-items:center;gap:9px}
 .foot .tmark img{height:28px;width:28px;border-radius:50%}
 
+
+/* select clipping fix */
+.frow{grid-template-columns:1fr 1fr}
+.field{min-width:0}
+.field input,.field select{min-width:0;width:100%}
+.field select{padding-right:30px;text-overflow:ellipsis}
+@media(max-width:420px){.frow{gap:8px}.field input,.field select{padding-left:12px;padding-right:12px;font-size:15px}.field select{padding-right:28px}}
+
 </style>
 </head>
 <body>
