@@ -131,6 +131,79 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
   .mark i{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .ln>span{transform:none}}
+
+/* lead form */
+.leadform{margin-top:34px;border:1px solid var(--line);background:rgba(255,255,255,.55);padding:22px 20px 20px;max-width:560px}
+.leadform h3{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-bottom:16px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.frow.one{grid-template-columns:1fr}
+.field{position:relative}
+.field label{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.field input,.field select{width:100%;border:0;border-bottom:1px solid rgba(19,19,17,.28);background:transparent;padding:8px 0;font-family:inherit;font-size:16px;color:var(--ink);border-radius:0;-webkit-appearance:none;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 15px,calc(100% - 7px) 15px;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:26px}
+.field input:focus,.field select:focus{outline:none;border-bottom-color:var(--accent)}
+.send{width:100%;margin-top:16px;border:0;background:var(--ink);color:var(--bg);font-family:inherit;font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:16px 18px;cursor:pointer;transition:background .4s var(--ease),transform .4s var(--ease)}
+.send:hover{background:var(--accent);transform:translateY(-1px)}
+.hint{margin-top:10px;font-size:12px;color:var(--accent);min-height:16px;letter-spacing:.02em}
+.fine{margin-top:10px;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+
+/* tiers */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.tier{padding:26px 22px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:background .5s var(--ease)}
+.tier:last-child{border-right:0}
+.tier:hover{background:rgba(255,255,255,.5)}
+.tier .nm{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.tier h4{font-size:clamp(19px,2.2vw,24px);font-weight:500;letter-spacing:-.02em}
+.tier .pr{font-family:'Instrument Serif',serif;font-size:clamp(26px,3.4vw,34px);line-height:1;letter-spacing:-.02em}
+.tier .pr small{display:block;font-family:'Inter Tight',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.tier ul{list-style:none;margin:6px 0 14px;display:grid;gap:7px}
+.tier li{font-size:13.5px;color:#3a3833;padding-left:14px;position:relative}
+.tier li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:1px;background:var(--accent)}
+.tier .ask{margin-top:auto;border:1px solid var(--ink);background:transparent;font-family:inherit;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:11px 12px;cursor:pointer;transition:background .4s var(--ease),color .4s var(--ease)}
+.tier .ask:hover{background:var(--ink);color:var(--bg)}
+.pricenote{margin-top:18px;font-size:12.5px;color:var(--muted);max-width:60ch}
+
+/* accordions */
+.acc{border-top:1px solid var(--ink)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:20px 0;font-size:clamp(17px,2vw,21px);letter-spacing:-.01em}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);min-width:76px}
+.acc summary .t{flex:1}
+.acc summary .x{width:14px;height:14px;position:relative;flex:none;align-self:center}
+.acc summary .x::before,.acc summary .x::after{content:"";position:absolute;background:var(--ink);transition:transform .4s var(--ease)}
+.acc summary .x::before{left:0;top:6px;width:14px;height:1px}
+.acc summary .x::after{left:6px;top:0;width:1px;height:14px}
+.acc details[open] summary .x::after{transform:scaleY(0)}
+.acc .body{padding:0 0 24px 92px;color:#3a3833;font-size:15px;line-height:1.6;max-width:64ch}
+.acc .body ul{list-style:none;display:grid;gap:8px;margin-top:4px}
+.acc .body li{padding-left:15px;position:relative}
+.acc .body li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:1px;background:var(--accent)}
+
+/* map */
+.mapwrap{border:1px solid var(--line);overflow:hidden;background:#e6e2d8}
+.mapwrap iframe{display:block;width:100%;height:300px;border:0;filter:saturate(.85) contrast(1.02)}
+.mapbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.mapbar span{font-size:12.5px;color:#3a3833}
+.mapbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);padding:10px 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:background .4s var(--ease),color .4s var(--ease)}
+.mapbtn:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){
+  .hero{padding-top:96px;padding-bottom:30px;min-height:auto}
+  h1{font-size:clamp(56px,16.4vw,86px);margin-top:14px}
+  .hero-sub{margin-top:20px;gap:16px}
+  .hero-sub .serif{display:none}
+  .score{border-top:0;padding-top:0}
+  .leadform{margin-top:20px;padding:18px 16px 16px;max-width:none}
+  .leadform h3{margin-bottom:12px}
+  .frow{grid-template-columns:1fr 1fr;gap:10px}
+  .frow .field select{font-size:15px}
+  .send{padding:15px 12px;margin-top:14px}
+  .tiers{grid-template-columns:1fr}
+  .tier{border-right:0;border-bottom:1px solid var(--line);padding:22px 0 24px}
+  .tier:last-child{border-bottom:0}
+  .acc .body{padding-left:0}
+  .acc summary .k{min-width:60px}
+}
 </style>
 </head>
 <body>
@@ -155,6 +228,30 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
           <span><em>240 Google reviews</em><br>Rated by people<br>who train here</span>
         </div>
       </div>
+
+      <form class="leadform" id="lead" novalidate>
+        <h3>Get a plan on WhatsApp</h3>
+        <div class="frow">
+          <div class="field"><label for="fn">Your name</label><input id="fn" name="name" type="text" autocomplete="name" placeholder="Name"></div>
+          <div class="field"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="fg">What you want</label>
+            <select id="fg" name="goal">
+              <option>Build strength</option><option>Lose weight</option><option>Get fitter</option>
+              <option>Personal training</option><option>Just want a trial</option>
+            </select>
+          </div>
+          <div class="field"><label for="ft">Preferred time</label>
+            <select id="ft" name="time">
+              <option>Early morning</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Late night</option>
+            </select>
+          </div>
+        </div>
+        <button class="send" type="submit">Send on WhatsApp</button>
+        <div class="hint" id="hint" role="status"></div>
+        <div class="fine">Opens WhatsApp with your message ready to send to Fitway Gym. Or call <a href="tel:+916239613249" style="border-bottom:1px solid currentColor">062396 13249</a>.</div>
+      </form>
     </div>
   </section>
 
@@ -213,6 +310,74 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
     </div>
   </section>
 
+
+  <section class="pad" id="membership">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Membership, in plain terms.</h2><div class="no">03 — Join</div></div>
+      <div class="tiers rv">
+        <div class="tier">
+          <div class="nm">01</div><h4>Monthly</h4>
+          <div class="pr">On enquiry<small>Ask on WhatsApp</small></div>
+          <ul><li>Full floor access</li><li>Induction on day one</li><li>No joining fee surprises</li></ul>
+          <button class="ask" data-tier="Monthly">Ask about monthly</button>
+        </div>
+        <div class="tier">
+          <div class="nm">02</div><h4>Three months</h4>
+          <div class="pr">On enquiry<small>Ask on WhatsApp</small></div>
+          <ul><li>Full floor access</li><li>Cheaper per month</li><li>Best for a first real run at it</li></ul>
+          <button class="ask" data-tier="Three months">Ask about 3 months</button>
+        </div>
+        <div class="tier">
+          <div class="nm">03</div><h4>Yearly + coaching</h4>
+          <div class="pr">On enquiry<small>Ask on WhatsApp</small></div>
+          <ul><li>Full floor access</li><li>Personal training slots</li><li>Programme reviewed monthly</li></ul>
+          <button class="ask" data-tier="Yearly with coaching">Ask about yearly</button>
+        </div>
+      </div>
+      <p class="pricenote">Fitway does not publish its rates online, so nothing here is made up. Tap a tier and the gym replies on WhatsApp with the current price and what it includes.</p>
+    </div>
+  </section>
+
+  <section class="pad" id="inside">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Inside the gym.</h2><div class="no">04 — Details</div></div>
+      <div class="acc rv">
+        <details><summary><span class="k">Floor</span><span class="t">Strength and free weights</span><span class="x"></span></summary>
+          <div class="body">Barbells, racks, benches and dumbbells to a heavy top end, with someone on the floor to check your setup before the load goes up.</div></details>
+        <details><summary><span class="k">Floor</span><span class="t">Cardio</span><span class="x"></span></summary>
+          <div class="body">Treadmills, cycles and cross trainers for warm-ups and conditioning days.</div></details>
+        <details><summary><span class="k">Coaching</span><span class="t">Personal training</span><span class="x"></span></summary>
+          <div class="body">One-to-one slots for form, programming and the first eight weeks, when most people quit. Ask about availability on WhatsApp.</div></details>
+        <details><summary><span class="k">Access</span><span class="t">Timings</span><span class="x"></span></summary>
+          <div class="body"><ul><li>Monday to Saturday: 5:30 am – 10:00 pm</li><li>Sunday: closed</li><li>Listed hours — tell us if these have changed.</li></ul></div></details>
+        <details><summary><span class="k">Start</span><span class="t">Trial and joining</span><span class="x"></span></summary>
+          <div class="body">Walk in during open hours for a look at the floor, or message first and ask for a trial session. Bring shoes you can lift in.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="find">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Find us.</h2><div class="no">05 — Location</div></div>
+      <div class="mapwrap rv">
+        <iframe title="Fitway Gym on the map" src="https://maps.google.com/maps?q=Fitway%20Gym%20Sector%2067%20Mohali&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="mapbar"><span>SCO 34–35, Sector 67, Mohali 160062</span><a class="mapbtn" href="https://www.google.com/maps/search/Fitway+Gym+Sector+67+Mohali" target="_blank" rel="noopener">Open in Google Maps</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="faq">
+    <div class="wrap">
+      <div class="sec-head rv"><h2>Questions people ask.</h2><div class="no">06 — FAQ</div></div>
+      <div class="acc rv">
+        <details><summary><span class="k">01</span><span class="t">Can I try before joining?</span><span class="x"></span></summary><div class="body">Yes — message the gym on WhatsApp and ask for a trial. That is the honest way to judge a floor.</div></details>
+        <details><summary><span class="k">02</span><span class="t">What does membership cost?</span><span class="x"></span></summary><div class="body">Fitway quotes on WhatsApp rather than publishing a rate card, so ask and you will get the current price for the term you want.</div></details>
+        <details><summary><span class="k">03</span><span class="t">Do I need a trainer?</span><span class="x"></span></summary><div class="body">Not to start. If you have never lifted, a few sessions will save you months of guessing.</div></details>
+        <details><summary><span class="k">04</span><span class="t">Is there parking?</span><span class="x"></span></summary><div class="body">Sector 67 market parking is right outside. Ask the gym for the closest spot on your first visit.</div></details>
+      </div>
+    </div>
+  </section>
+
   <section class="visit" id="visit">
     <div class="wrap grid">
       <div class="rv">
@@ -248,6 +413,29 @@ addEventListener('scroll',()=>{
 },{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.16,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* WhatsApp lead funnel */
+(function(){
+  var WA='916239613249', GYM='Fitway Gym';
+  function open(text){ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank'); }
+  var f=document.getElementById('lead');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var n=(f.name.value||'').trim(), ph=(f.phone.value||'').replace(/\D/g,''), g=f.goal.value, t=f.time.value, h=document.getElementById('hint');
+      if(n.length<2){h.textContent='Add your name so the gym knows who is messaging.';return;}
+      if(ph.length<10){h.textContent='Add a 10-digit phone number.';return;}
+      h.textContent='';
+      open('Hi '+GYM+', I found your website. My name is '+n+', phone '+ph+'. I am looking to '+g.toLowerCase()+', preferred time '+t.toLowerCase()+'. Please share membership details and a trial.');
+    });
+  }
+  document.querySelectorAll('.ask').forEach(function(b){
+    b.addEventListener('click',function(){
+      var tier=b.getAttribute('data-tier')||'a membership';
+      open('Hi '+GYM+', I found your website. I would like details on the '+tier+' membership - price, what it includes, and when I can visit.');
+    });
+  });
+})();
+
 </script>
 </body>
 </html>
