@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ultimate Fitness — Phase 11, Mohali</title>
 <meta name="description" content="Ultimate Fitness, Phase 11, Mohali. The biggest floor in the neighbourhood, and the most reviewed.">
-<meta name="theme-color" content="#f7f3ec">
+<meta name="theme-color" content="#0b0b0c">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f3ec;--ink:#191512;--muted:#7c7268;--line:rgba(25,21,18,.16);--ac:#5f2027;--gold:#b08a4f;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -181,6 +181,69 @@ header.tight{background:rgba(247,243,236,.78)}
 .mapwrap iframe{border-radius:22px 22px 0 0}
 .mapbtn{border-radius:999px}
 .tier .ask{border-radius:999px}
+
+/* ===== Ultimate brand: red / near-black / white ===== */
+:root{--bg:#0b0b0c;--ink:#f6f4f1;--muted:rgba(246,244,241,.58);--line:rgba(255,255,255,.14);--ac:#e8172b;--deep:#7a1019;--gold:#e8172b}
+body{background:
+ radial-gradient(900px 520px at 82% -8%,rgba(122,16,25,.55),transparent 62%),
+ radial-gradient(700px 420px at 8% 4%,rgba(232,23,43,.14),transparent 60%),
+ #0b0b0c;color:var(--ink)}
+::selection{background:var(--ac);color:#fff}
+.serif,h1,h2,.band p,.count b,.tel,.item h3,.lede,.ghead h2{font-family:'Barlow Condensed',system-ui,sans-serif;font-style:italic;text-transform:uppercase;font-weight:700;letter-spacing:-.005em}
+h1{font-size:clamp(64px,17vw,190px);line-height:.8;letter-spacing:-.02em}
+h1 em,h2 em{color:var(--ac);font-style:italic}
+h2{font-size:clamp(34px,5.6vw,70px);line-height:.92}
+.brand b{font-family:'Barlow Condensed',sans-serif;font-style:italic;text-transform:uppercase;font-weight:800;font-size:21px;letter-spacing:.01em}
+.brand i{color:rgba(246,244,241,.5)}
+.mono{color:rgba(246,244,241,.5)}
+.hero .hfoot p,.cols2 p,.item p,.note,.info dd,.acc .body{color:rgba(246,244,241,.72)}
+.lede{color:#fff!important;font-size:clamp(24px,3vw,34px);line-height:1.12}
+.item .k,.info dt,.tier .nm{color:var(--ac)}
+.tier h4{font-family:'Barlow Condensed',sans-serif;font-style:italic;text-transform:uppercase;font-weight:700;letter-spacing:.01em;font-size:clamp(22px,2.6vw,28px)}
+.tier .pr{font-family:'Barlow Condensed',sans-serif;font-style:italic;text-transform:uppercase;font-weight:600;font-size:clamp(22px,2.7vw,27px);letter-spacing:.01em}
+header{background:linear-gradient(rgba(11,11,12,.72),rgba(11,11,12,0));-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+header.tight{background:rgba(11,11,12,.82);border-bottom:1px solid var(--line)}
+.band{background:linear-gradient(120deg,#7a1019,#5c0b13 70%);color:#fff}
+.band p em{color:#ff8f9a}
+.band dt{color:rgba(255,255,255,.6)}
+.tel-sm{border-color:rgba(255,255,255,.28)}
+.tel-sm:hover{background:#fff;color:#0b0b0c}
+.tel:hover{color:var(--ac)}
+.link{border-bottom-color:var(--ac);color:#fff}
+.bar{background:var(--ac)}
+footer{border-top:1px solid var(--line)}
+/* glass on dark */
+.leadform{background:linear-gradient(150deg,rgba(255,255,255,.10),rgba(255,255,255,.035) 55%,rgba(255,255,255,.075));border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 30px 70px rgba(0,0,0,.55);border-radius:26px}
+.leadform h3{color:rgba(255,255,255,.55)}
+.field input,.field select{background:rgba(255,255,255,.075);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 0 rgba(0,0,0,.35);border-radius:14px}
+.field input::placeholder{color:rgba(255,255,255,.34)}
+.field input:focus,.field select:focus{background:rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 1px rgba(232,23,43,.75),0 16px 34px rgba(0,0,0,.5);transform:translateY(-2px)}
+.field select{background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%)}
+.field select option{color:#111}
+.send{background:linear-gradient(180deg,#f4202f,#c40e1f);color:#fff;box-shadow:0 14px 34px rgba(232,23,43,.32)}
+.send:hover{box-shadow:0 20px 44px rgba(232,23,43,.4);filter:none}
+.hint{color:#ff9aa4}
+.tier{background:linear-gradient(150deg,rgba(255,255,255,.085),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.12);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.tier:hover{background:rgba(255,255,255,.06)}
+.tier .ask{border-color:rgba(255,255,255,.32)}
+.tier .ask:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+.mapwrap{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.mapwrap iframe{filter:saturate(.9) contrast(1.02)}
+.mapbtn{border-color:rgba(255,255,255,.3)}
+.mapbtn:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+.acc{border-top-color:rgba(255,255,255,.2)}
+.acc summary .k{color:rgba(255,255,255,.45)}
+.acc .body li::before,.tier li::before{background:var(--ac)}
+.tier ul{margin-top:4px}
+.foot{color:rgba(255,255,255,.55);align-items:center}
+.foot .fbrand{display:flex;align-items:center;gap:10px}
+.foot img{width:34px;height:34px;display:block}
+.foot .ig{border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px;color:#fff}
+.mark{width:34px;height:34px;display:block;flex:none}
+.brand{gap:11px;align-items:center}
+.brand .bwrap{display:flex;flex-direction:column;line-height:1}
+.brand .bwrap span{font-size:8.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:4px;font-family:'Inter Tight',sans-serif;font-style:normal}
+@media(max-width:840px){.brand i{display:none}.mark{width:30px;height:30px}}
 </style>
 </head>
 <body>
@@ -188,7 +251,7 @@ header.tight{background:rgba(247,243,236,.78)}
 
 <header id="hdr">
   <div class="wrap nav">
-    <a class="brand" href="#top"><b>Ultimate</b><i>Phase 11 · Mohali</i></a>
+    <a class="brand" href="#top"><img class="mark" src="data:image/png;base64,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" alt="Pro Ultimate Gyms"><span class="bwrap"><b>Ultimate Fitness</b><span>Phase 11 &middot; Mohali</span></span></a>
     <a class="tel-sm" href="tel:+919888745521">098887 45521</a>
   </div>
 </header>
@@ -338,8 +401,9 @@ header.tight{background:rgba(247,243,236,.78)}
 
 <footer>
   <div class="wrap foot">
-    <div>Ultimate Fitness · Phase 11, Mohali</div>
-    <div>4.8 ★ · 1,585 reviews</div>
+    <div class="fbrand"><img src="data:image/png;base64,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" alt="Pro Ultimate Gyms"><span>Ultimate Fitness &middot; Phase 11, Mohali</span></div>
+    <div><a class="ig" href="https://www.instagram.com/proultimategyms/" target="_blank" rel="noopener">@PROULTIMATEGYMS</a></div>
+    <div>4.8 &#9733; &middot; 1,585 reviews</div>
   </div>
 </footer>
 
