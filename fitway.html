@@ -235,6 +235,43 @@ footer{padding:34px 0 44px;border-top:1px solid var(--line)}
 .gal figure{margin:0;overflow:hidden;border-radius:16px;background:#141414}
 .gal img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 @media(max-width:620px){.gal{grid-template-columns:repeat(2,1fr)}.photohero img{aspect-ratio:4/3}}
+
+/* ===== Fitway brand: signage yellow + black + red ===== */
+:root{--bg:#0b0b0b;--ink:#f6f4ef;--muted:rgba(246,244,239,.55);--line:rgba(255,255,255,.15);--accent:#ffd400;--red:#e63329}
+body{background:#0b0b0b;color:#f6f4ef}
+body::after{opacity:.06;mix-blend-mode:screen}
+::selection{background:#ffd400;color:#0b0b0b}
+header{background:linear-gradient(rgba(11,11,11,.88),rgba(11,11,11,0))}
+header.tight{background:#0b0b0b;border-bottom:1px solid var(--line)}
+.serif,h1,h2{font-family:'Barlow Condensed',system-ui,sans-serif;font-style:italic;text-transform:uppercase;font-weight:800;letter-spacing:-.005em}
+h1{line-height:.8;font-size:clamp(70px,16.4vw,204px)}
+.mark b{color:#ffd400;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:20px;letter-spacing:.06em}
+.mark i{color:rgba(255,255,255,.5)}
+.call{border-color:rgba(255,255,255,.32);color:#fff}
+.call:hover{background:#ffd400;color:#0b0b0b;border-color:#ffd400}
+main p,.lede,.note,dd,.item p,.hero-sub p,.tri p,.visit .lead,.tier li,.acc .body,.mapbar span{color:rgba(246,244,239,.74)!important}
+.lede{color:#fff!important}
+.statement p em{color:#ffd400}
+.statement{background:#131311}
+.strip{background:rgba(255,255,255,.06)}
+.strip span{color:rgba(246,244,239,.62)}
+.leadform{background:linear-gradient(150deg,rgba(255,255,255,.10),rgba(255,255,255,.035) 55%,rgba(255,255,255,.075));border:1px solid rgba(255,255,255,.16);border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 30px 70px rgba(0,0,0,.6)}
+.field input,.field select{background:rgba(255,255,255,.08);color:#fff;border:0;border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.field input::placeholder{color:rgba(255,255,255,.34)}
+.field input:focus,.field select:focus{background:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 1px rgba(255,212,0,.8),0 16px 34px rgba(0,0,0,.5);outline:none}
+.send{background:#ffd400;color:#0b0b0b;border-radius:999px;font-weight:600;letter-spacing:.16em;box-shadow:0 14px 34px rgba(255,212,0,.22)}
+.tier{background:linear-gradient(150deg,rgba(255,255,255,.075),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.13);border-radius:22px}
+.mapwrap{background:#141414;border:1px solid rgba(255,255,255,.14);border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.mapbtn{border-color:rgba(255,255,255,.3)}
+.mapbtn:hover{background:#ffd400;color:#0b0b0b;border-color:#ffd400}
+.acc{border-top-color:rgba(255,255,255,.2)}
+.foot{color:rgba(255,255,255,.55)}
+.foot b{color:#ffd400}
+.frow{grid-template-columns:1fr 1fr}
+.field{min-width:0}
+.field input,.field select{min-width:0;width:100%}
+.field select{padding-right:30px}
+@media(max-width:420px){.frow{gap:8px}.field input,.field select{padding-left:12px;padding-right:12px;font-size:15px}.field select{padding-right:28px}}
 </style>
 </head>
 <body>
